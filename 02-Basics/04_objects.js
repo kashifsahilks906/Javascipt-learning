@@ -31,3 +31,17 @@ console.log(obj3)
 console.log(Object.keys(tinderUser));
 console.log(Object.values(tinderUser));
 console.log(Object.entries(tinderUser));
+
+
+const course={
+    courseName:'js in hindi',
+    price:'999',
+    courseInstructor: 'Hitesh'
+}
+
+
+console.log(course.courseInstructor)
+// Destructuring
+const {courseInstructor: Instructor}=course
+
+console.log(Instructor)
