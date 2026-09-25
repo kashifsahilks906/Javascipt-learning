@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color: #212121; color: white;">
+    <div class="parent">
+        <div class="day">Monday</div>
+        <div class="day">Tuesday</div>
+        <div class="day">Wednesday</div>
+        <div class="day">Thurday</div>
+        <div class="day">Friday</div>
+    </div>
+</body>
+
+<script>
+    const parent=document.querySelector('.parent')
+    console.log(parent)
+
+    // -----parent to children--------
+    console.log(parent.children)
+
+    const pararr= Array.from(parent.children)
+
+    pararr.forEach( (item)=>{
+        console.log(item);
+    })
+
+    parent.children[3].style.color='orange'
+
+    console.log(parent.firstElementChild);
+    console.log(parent.lastElementChild);
+
+    // --------children to parent------------
+    const dayOne= document.querySelector('.day')
+    console.log('Child-to-parent\n',dayOne.parentElement);
+    console.log(dayOne.nextElementSibling);
+    
+    // line break/comments are counted as nodes
+    console.log(parent.childNodes);
+</script>
+
+</html>

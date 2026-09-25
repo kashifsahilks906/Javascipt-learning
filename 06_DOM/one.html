@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DocumentObjectModel(DOM) Learning</title>
+    <style>
+        .bg-blck{
+            background-color: #212121;
+            color: white;
+        }
+    </style>
+</head>
+<body class="bg-blck">
+    <div id="heading" >
+        <h2 id="title" class="heading">DOM Learning on Chai aur Code <span style="display: none;">Hidden Text</span> </h2>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <h2>Lorem ipsum dolor sit amet.</h2>
+        <p>Lorem ipsum dolor sit amet.</p>
+        <ul>
+            <li>one</li>
+            <li>two</li>
+            <li>three</li>
+        </ul>
+    </div>
+</body>
+</html>
+
+<!-- 
+Console.dir(document) 
+document.getElementById('firstHeading').innerHTML='Kashif'
+document.getElementById('heading').getAttribute('id')
+document.getElementById('heading').setAttribute('id','title')
+
+const title= document.getElementById('heading')
+title.style.background='green'
+
+
+title.innerText        (don't Show hidden text)
+            output: 'DOM Learning on Chai aur Code'
+title.textContent       (show hidden text)
+            output: 'DOM Learning on Chai aur Code Hidden Text '
+title.innerHTML
+            output: 'DOM Learning on Chai aur Code <span style="display: none;">Hidden Text</span>''
+
+------------ .querySelector(Return the first one)---------------
+document.querySelector('h2') 
+
+document.querySelector('#title')   #check by id
+        output: <h2 id=​"title" class=​"heading">​"DOM Learning on Chai aur Code "<span style=​"display:​ none;​">​Hidden Text​</span>​</h2>​
+document.querySelector('.heading')  #check by className
+        output: <h2 id=​"title" class=​"heading">​…​</h2>​
+
+------------ .querySelectorAll(Return all)---------------
+document.querySelectorAll('li')
+        output: NodeList(4) [h2#title.heading, h2, h2, h2]0: h2#title.heading1: h22: h23: h2length: 4[[Prototype]]: NodeList
+
+#converting HTMLCOllection or NodeList
+Arrayfrom()
+
+
+-->
