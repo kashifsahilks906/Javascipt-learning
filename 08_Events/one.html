@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="background-color: #414141; color: aliceblue;">
+
+    <h2>Amazing image</h2>
+
+    <div>
+        <ul id="images">
+            <li>
+                <img
+                    width="200px"
+                    id="photoshop"
+                    src="https://images.pexels.com/photos/3561339/pexels-photo-3561339.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+                    alt="photoshop"
+                >
+            </li>
+
+            <li>
+                <img
+                    width="200px"
+                    id="japan"
+                    src="https://images.pexels.com/photos/3532553/pexels-photo-3532553.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+                    alt=""
+                >
+            </li>
+
+            <li>
+                <img
+                    width="200px"
+                    id="river"
+                    src="https://images.pexels.com/photos/3532551/pexels-photo-3532551.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+                    alt=""
+                >
+            </li>
+
+            <li>
+                <img
+                    width="200px"
+                    id="owl"
+                    src="https://images.pexels.com/photos/3532552/pexels-photo-3532552.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+                    alt=""
+                >
+            </li>
+
+            <li>
+                <img
+                    width="200px"
+                    id="prayer"
+                    src="https://images.pexels.com/photos/2522671/pexels-photo-2522671.jpeg?auto=compress&cs=tinysrgb&w=1600&lazy=load"
+                    alt=""
+                >
+            </li>
+
+            <li style="color:aliceblue">
+                <a style="color: aliceblue;" href="https://google.com" id="google">Google</a>
+            </li>
+        </ul>
+    </div>
+
+</body>
+<script>
+//      -------------Basics---------------
+//     // not scaleable approach
+    
+//     // document.getElementById('owl').onclick= ()=>{
+//     //     alert('owl Clicked')
+//     // }
+//     // attachEvent()
+//     // jQuery- on
+
+//     /*
+//     1) e.type = click
+//                 mouseover
+//                 keydown
+//                 keyup
+//                 submit
+//                 change
+
+//     2) e.timestamp = Tells you when the event occurred, measured in milliseconds
+//                       from the page/browser's time origin.
+
+//     3) e.preventDefault() = It stops the browser's default behavior for that event.
+
+//     4) e.target = Tells you the actual element where the event originated.
+
+//     5) e.currentTarget = It tells you the element whose event listener is
+//                          currently executing.
+
+//     6) e.toElement = It historically represented the element the pointer was
+//                      moving toward during some mouse events.
+
+//     7) e.srcElement = Legacy property that refers to the element where the event
+//                       originated. Use e.target in modern JavaScript.
+
+//     8) e.clientX = Gives the mouse pointer's X-coordinate relative to the
+//                    browser's viewport.
+
+//     9) e.clientY = Gives the mouse pointer's Y-coordinate relative to the
+//                    browser's viewport.
+
+//     10) e.screenX = Gives the mouse pointer's X-coordinate relative to the
+//                     physical screen.
+
+//     11) e.screenY = Gives the mouse pointer's Y-coordinate relative to the
+//                     physical screen.
+
+//     12) e.altKey = Returns true if the Alt key was pressed when the event
+//                    occurred, otherwise false.
+
+//     13) e.ctrlKey = Returns true if the Ctrl key was pressed when the event
+//                     occurred, otherwise false.
+
+//     14) e.shiftKey = Returns true if the Shift key was pressed when the event
+//                      occurred, otherwise false.
+
+//     15) e.keyCode = Legacy property that gives a numeric code representing
+//                     the key that was pressed. Deprecated.
+//                     Use e.key or e.code instead.
+// */
+//    /*
+//    false= bubbling (bottom to top events)
+//    true= capturing mode(top to bottom event)
+//    just event order nothing else
+//    */
+//     document.getElementById('images').addEventListener('click',(e)=>{
+//         // e = e have browser+envirment(where click etc) events
+//         console.log('Clicked inside the ul')
+//     },false)
+//     document.getElementById('owl').addEventListener('click',(e)=>{
+//         // e = e have browser+envirment(where click etc) events
+//         console.log('Owl clicked')
+//         e.stopPropagation()
+//     },false)
+//     // when i click on owl the event print order willbe 
+//     /*
+//     owl clicked
+//     clicked inside the ul
+//     "because of false"
+//     */
+
+//     document.getElementById('google').addEventListener('click',(e)=>{
+//         e.preventDefault()
+//         e.stopPropagation()
+//         console.log('Google Clicked');
+        
+//     },false)
+    document.querySelector('#images').addEventListener('click',(e)=>{
+        console.log(e.target.parentNode);
+        if (e.target.tagName === 'IMG') {
+            let removeIt=e.target.parentNode
+            removeIt.remove()
+            // removeIt.parentNode.removeChild(removeIt)
+        }
+        
+    })
+    
+</script>
+</html>
